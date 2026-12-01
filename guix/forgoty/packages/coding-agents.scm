@@ -12,7 +12,7 @@
 (define-public eca
   (package
    (name "eca")
-   (version "0.169.0")
+   (version "0.177.0")
    (source
     (origin
      (method url-fetch)
@@ -20,7 +20,7 @@
            "https://github.com/editor-code-assistant/eca/releases/download/"
            version "/eca-native-linux-amd64.zip"))
      (sha256
-      (base32 "18hzqq4b693jqk7fl4835ipymz475cgdkbxpbpkgh3pylknzwjh4"))))
+      (base32 "0sinmsx6k4kr3b9xqrgk443lan16dc2vvq0nazc8kwrf10a8dj7f"))))
    (build-system binary-build-system)
    (native-inputs (list unzip))
    (inputs (list glibc zlib))

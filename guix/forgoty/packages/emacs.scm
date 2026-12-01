@@ -187,7 +187,7 @@ $kanji\"; $bibtex = \"pbibtex $kanji\"; $dvipdf = dvipdfmx -o %D %S'; $pdf_mode 
     (license #f)))
 
 (define-public emacs-editor-code-assistant
-  (let ((commit "d08930b63ec91898019a931f13556deca7433828")
+  (let ((commit "876481745e16ddb1e313eb4aa4a1328e3d9e22c1")
         (revision "0"))
     (package
       (name "emacs-editor-code-assistant")
@@ -200,7 +200,7 @@ $kanji\"; $bibtex = \"pbibtex $kanji\"; $dvipdf = dvipdfmx -o %D %S'; $pdf_mode 
               (commit commit)))
         (file-name (git-file-name name version))
         (sha256
-          (base32 "0d1arns4dc8sr8g8kqxl6a9qk8v1ihmip7bxfks9w3bljf9kjn78"))))
+          (base32 "07hbysdalf9dcw9lypr26yij8lqla3nxnwkmrvi2rmhpa9g3813y"))))
       (build-system emacs-build-system)
       (home-page "https://github.com/editor-code-assistant/eca-emacs")
       (propagated-inputs (list emacs-compat emacs-dash emacs-f
